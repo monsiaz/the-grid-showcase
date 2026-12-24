@@ -20,10 +20,19 @@ The site runs on Next.js 16, React 19, TypeScript, Payload 3 on PostgreSQL, Tail
 
 Pages come from the Vercel ISR cache. A save in the Payload back office calls `revalidatePath("/", "layout")` and the next visit regenerates the page.
 
+## Run
+
+There is no `package.json` and nothing to run: the excerpts do not build without the private repository. Read them under `snippets/`.
+
 ## Result
 
 Google clicks per month went from 195 in June 2026 to 380 in November 2026 (Search Console, queried on 2026-12-20).
 
 ## Limits
 
-There is no `package.json` and nothing to run: the excerpts do not build without the private repository. `seo-field.ts` uses a plain text field for the Open Graph image; the production code uses a media picker.
+- The excerpts are trimmed, so they differ from the production files.
+- `seo-field.ts` uses a plain text field for the Open Graph image; the production code uses a media picker.
+
+## Licence
+
+No open-source licence: the repository has no `LICENSE` file. The site is client work by Azcode.
